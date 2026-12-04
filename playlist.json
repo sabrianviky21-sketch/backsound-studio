@@ -1,0 +1,295 @@
+{
+ "nama": "Backsound Studio",
+ "versi": 1,
+ "diperbarui": "2026-12-04",
+ "catatan": "Musik latar instrumental buatan Lyria (Gemini). Volume sudah disamakan -16 LUFS. 'loop' = titik sambung yang pas di ketukan (detik).",
+ "kategori": {
+  "edukasi": {
+   "label": "Edukasi",
+   "kata_kunci": [
+    "edukasi",
+    "belajar",
+    "pelajaran",
+    "materi",
+    "penjelasan",
+    "sekolah",
+    "siswa",
+    "guru",
+    "sains",
+    "kesehatan",
+    "tips",
+    "cara",
+    "mengenal",
+    "apa itu",
+    "kenapa",
+    "bagaimana",
+    "tutorial"
+   ]
+  },
+  "presentasi": {
+   "label": "Presentasi & bisnis",
+   "kata_kunci": [
+    "presentasi",
+    "bisnis",
+    "perusahaan",
+    "company profile",
+    "produk",
+    "laporan",
+    "strategi",
+    "pemasaran",
+    "marketing",
+    "startup",
+    "rapat",
+    "kantor",
+    "penjualan",
+    "proposal",
+    "investor",
+    "brand",
+    "layanan",
+    "korporat"
+   ]
+  }
+ },
+ "lagu": [
+  {
+   "id": "presentasi/strategic-calm",
+   "judul": "Strategic Calm",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/strategic-calm.mp3",
+   "durasi": 167.44,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 65.38,
+    "akhir": 135.78
+   }
+  },
+  {
+   "id": "presentasi/open-strategy",
+   "judul": "Open Strategy",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/open-strategy.mp3",
+   "durasi": 177.84,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 58.43,
+    "akhir": 149.63
+   }
+  },
+  {
+   "id": "presentasi/blueprints-and-coffee",
+   "judul": "Blueprints and Coffee",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/blueprints-and-coffee.mp3",
+   "durasi": 174.37,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 3.4,
+    "akhir": 155.4
+   }
+  },
+  {
+   "id": "presentasi/calculated-momentum",
+   "judul": "Calculated Momentum",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/calculated-momentum.mp3",
+   "durasi": 171.47,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 28.53,
+    "akhir": 160.53
+   }
+  },
+  {
+   "id": "presentasi/intentional-progress",
+   "judul": "Intentional Progress",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/intentional-progress.mp3",
+   "durasi": 178.0,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 12.01,
+    "akhir": 161.61
+   }
+  },
+  {
+   "id": "presentasi/glass-walls-at-noon",
+   "judul": "Glass Walls at Noon",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/glass-walls-at-noon.mp3",
+   "durasi": 175.8,
+   "lufs": -16.8,
+   "loop": {
+    "mulai": 20,
+    "akhir": 129.8
+   }
+  },
+  {
+   "id": "presentasi/open-office-mornings",
+   "judul": "Open Office Mornings",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/open-office-mornings.mp3",
+   "durasi": 176.4,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 7.37,
+    "akhir": 125.47
+   }
+  },
+  {
+   "id": "presentasi/the-daily-ascent",
+   "judul": "The Daily Ascent",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/the-daily-ascent.mp3",
+   "durasi": 177.08,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 11.33,
+    "akhir": 166.33
+   }
+  },
+  {
+   "id": "presentasi/measured-steps-forward",
+   "judul": "Measured Steps Forward",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/measured-steps-forward.mp3",
+   "durasi": 178.47,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 26.87,
+    "akhir": 158.87
+   }
+  },
+  {
+   "id": "presentasi/the-clear-horizon",
+   "judul": "The Clear Horizon",
+   "kategori": "presentasi",
+   "file": "musik/presentasi/the-clear-horizon.mp3",
+   "durasi": 176.38,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 42.26,
+    "akhir": 153.66
+   }
+  },
+  {
+   "id": "edukasi/the-measured-inquiry",
+   "judul": "The Measured Inquiry",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/the-measured-inquiry.mp3",
+   "durasi": 175.86,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 19.78,
+    "akhir": 132.08
+   }
+  },
+  {
+   "id": "edukasi/morning-pages",
+   "judul": "Morning Pages",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/morning-pages.mp3",
+   "durasi": 176.48,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 13.39,
+    "akhir": 162.99
+   }
+  },
+  {
+   "id": "edukasi/answers-in-the-gears",
+   "judul": "Answers in the Gears",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/answers-in-the-gears.mp3",
+   "durasi": 175.62,
+   "lufs": -16.3,
+   "loop": {
+    "mulai": 2.15,
+    "akhir": 148.05
+   }
+  },
+  {
+   "id": "edukasi/steps-toward-clarity",
+   "judul": "Steps Toward Clarity",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/steps-toward-clarity.mp3",
+   "durasi": 162.38,
+   "lufs": -16.6,
+   "loop": {
+    "mulai": 33.81,
+    "akhir": 145.21
+   }
+  },
+  {
+   "id": "edukasi/one-small-idea",
+   "judul": "One Small Idea",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/one-small-idea.mp3",
+   "durasi": 175.52,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 20.08,
+    "akhir": 158.28
+   }
+  },
+  {
+   "id": "edukasi/a-logical-afternoon",
+   "judul": "A Logical Afternoon",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/a-logical-afternoon.mp3",
+   "durasi": 175.8,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 56.78,
+    "akhir": 164.28
+   }
+  },
+  {
+   "id": "edukasi/pencil-and-page",
+   "judul": "Pencil and Page",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/pencil-and-page.mp3",
+   "durasi": 169.56,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 22.11,
+    "akhir": 158.91
+   }
+  },
+  {
+   "id": "edukasi/small-steps-forward",
+   "judul": "Small Steps Forward",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/small-steps-forward.mp3",
+   "durasi": 163.84,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 54.57,
+    "akhir": 146.37
+   }
+  },
+  {
+   "id": "edukasi/morning-paper-strategy",
+   "judul": "Morning Paper Strategy",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/morning-paper-strategy.mp3",
+   "durasi": 174.47,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 71.97,
+    "akhir": 151.67
+   }
+  },
+  {
+   "id": "edukasi/questions-on-the-desk",
+   "judul": "Questions on the Desk",
+   "kategori": "edukasi",
+   "file": "musik/edukasi/questions-on-the-desk.mp3",
+   "durasi": 178.29,
+   "lufs": -16.4,
+   "loop": {
+    "mulai": 29.18,
+    "akhir": 161.98
+   }
+  }
+ ]
+}
