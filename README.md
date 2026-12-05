@@ -13,3 +13,11 @@ Koleksi musik latar instrumental (tanpa vokal) untuk video edukasi & presentasi,
 3. Commit. Aplikasi otomatis membaca daftar terbaru (jsDelivr bisa butuh beberapa menit untuk memperbarui cache).
 
 Lagu dibuat dengan Lyria (Gemini) oleh pemilik repo.
+
+## Pustaka mulut (lip-sync)
+
+`mulut/perempuan/lib.json` + `M-01.webp` … `M-10.webp`
+
+- Tiap `.webp` = lembar sprite 16 kolom, frame 320×180, latar sudah transparan (asal: klip Veo green screen 24 fps).
+- `lib.json` → `klip[].f[i] = [buka 0-1, lebar 0-1, x0, y0, x1, y1]` per frame; `ref.tutup` = bbox bibir tertutup sebagai patokan.
+- Dipakai Studio Video Otomatis untuk menempel mulut ke karakter tanpa mulut.
