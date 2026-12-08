@@ -28,5 +28,5 @@ Lagu dibuat dengan Lyria (Gemini) oleh pemilik repo.
 
 - Tiap file sudah dipotong (tanpa jeda di awal, supaya pas waktunya), mono 44,1 kHz, volume disamakan (−16 LUFS).
 - `sfx.json` → `kategori.<nama>[] = {file, dur, nama}` dan `keterangan` per kategori.
-- Kategori: angin, zoom, riser, pop, ui, klik, mengetik, spidol, digital, hentakan, mekanik, lucu, momen, telepon, teriak, suasana.
+- Kategori: lihat `keterangan` di sfx.json.
 - Dipakai Studio Video Otomatis untuk bunyi transisi, kartu muncul, teks mengetik, dll. Kategori yang kosong memakai bunyi sintesis bawaan aplikasi.
