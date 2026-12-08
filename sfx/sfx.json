@@ -1,0 +1,395 @@
+{
+ "versi": 1,
+ "kategori": {
+  "angin": [
+   {
+    "file": "sfx/angin/whoosh-panah.mp3",
+    "dur": 0.496,
+    "nama": "whoosh-panah"
+   },
+   {
+    "file": "sfx/angin/whoosh-listrik.mp3",
+    "dur": 1.75,
+    "nama": "whoosh-listrik"
+   },
+   {
+    "file": "sfx/angin/sapu-cepat.mp3",
+    "dur": 0.81,
+    "nama": "sapu-cepat"
+   },
+   {
+    "file": "sfx/angin/swipe-01.mp3",
+    "dur": 0.47,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-02.mp3",
+    "dur": 0.261,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-03.mp3",
+    "dur": 0.261,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-04.mp3",
+    "dur": 0.313,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-05.mp3",
+    "dur": 0.313,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-06.mp3",
+    "dur": 0.209,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-07.mp3",
+    "dur": 0.287,
+    "nama": "swipe"
+   },
+   {
+    "file": "sfx/angin/swipe-08.mp3",
+    "dur": 0.653,
+    "nama": "swipe"
+   }
+  ],
+  "zoom": [
+   {
+    "file": "sfx/zoom/zoom.mp3",
+    "dur": 1.907,
+    "nama": "zoom"
+   }
+  ],
+  "riser": [
+   {
+    "file": "sfx/riser/riser-logam-panjang.mp3",
+    "dur": 5.669,
+    "nama": "riser-logam-panjang"
+   },
+   {
+    "file": "sfx/riser/riser-logam.mp3",
+    "dur": 1.985,
+    "nama": "riser-logam"
+   }
+  ],
+  "pop": [
+   {
+    "file": "sfx/pop/pop.mp3",
+    "dur": 0.209,
+    "nama": "pop"
+   },
+   {
+    "file": "sfx/pop/lompat.mp3",
+    "dur": 0.601,
+    "nama": "lompat"
+   }
+  ],
+  "ui": [
+   {
+    "file": "sfx/ui/ui-70.mp3",
+    "dur": 0.287,
+    "nama": "ui-70"
+   },
+   {
+    "file": "sfx/ui/ui-73.mp3",
+    "dur": 0.313,
+    "nama": "ui-73"
+   }
+  ],
+  "klik": [
+   {
+    "file": "sfx/klik/klik-klasik.mp3",
+    "dur": 0.34,
+    "nama": "klik-klasik"
+   },
+   {
+    "file": "sfx/klik/klik-mouse-jelas.mp3",
+    "dur": 0.627,
+    "nama": "klik-mouse-jelas"
+   },
+   {
+    "file": "sfx/klik/klik-ganda.mp3",
+    "dur": 0.313,
+    "nama": "klik-ganda"
+   },
+   {
+    "file": "sfx/klik/tombol-laptop.mp3",
+    "dur": 0.313,
+    "nama": "tombol-laptop"
+   },
+   {
+    "file": "sfx/klik/klik-mouse.mp3",
+    "dur": 0.235,
+    "nama": "klik-mouse"
+   }
+  ],
+  "mengetik": [
+   {
+    "file": "sfx/mengetik/ketik.mp3",
+    "dur": 3.187,
+    "nama": "ketik"
+   },
+   {
+    "file": "sfx/mengetik/ketik-laptop.mp3",
+    "dur": 10.136,
+    "nama": "ketik-laptop"
+   }
+  ],
+  "spidol": [
+   {
+    "file": "sfx/spidol/spidol-lingkar-01.mp3",
+    "dur": 0.601,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/spidol-lingkar-02.mp3",
+    "dur": 0.627,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/spidol-lingkar-03.mp3",
+    "dur": 0.627,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/spidol-lingkar-04.mp3",
+    "dur": 0.575,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/spidol-lingkar-05.mp3",
+    "dur": 0.705,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/spidol-lingkar-06.mp3",
+    "dur": 0.444,
+    "nama": "spidol-lingkar"
+   },
+   {
+    "file": "sfx/spidol/pensil.mp3",
+    "dur": 0.549,
+    "nama": "pensil"
+   }
+  ],
+  "digital": [
+   {
+    "file": "sfx/digital/angka-display.mp3",
+    "dur": 1.985,
+    "nama": "angka-display"
+   },
+   {
+    "file": "sfx/digital/memuat-data-01.mp3",
+    "dur": 6.034,
+    "nama": "memuat-data"
+   },
+   {
+    "file": "sfx/digital/memuat-data-02.mp3",
+    "dur": 5.016,
+    "nama": "memuat-data"
+   },
+   {
+    "file": "sfx/digital/komputer-lama.mp3",
+    "dur": 8.046,
+    "nama": "komputer-lama"
+   }
+  ],
+  "hentakan": [
+   {
+    "file": "sfx/hentakan/landasan.mp3",
+    "dur": 1.28,
+    "nama": "landasan"
+   },
+   {
+    "file": "sfx/hentakan/bass-drop.mp3",
+    "dur": 3.527,
+    "nama": "bass-drop"
+   },
+   {
+    "file": "sfx/hentakan/tampar.mp3",
+    "dur": 0.601,
+    "nama": "tampar"
+   },
+   {
+    "file": "sfx/hentakan/pecah-puing.mp3",
+    "dur": 4.545,
+    "nama": "pecah-puing"
+   },
+   {
+    "file": "sfx/hentakan/tulang-retak.mp3",
+    "dur": 0.679,
+    "nama": "tulang-retak"
+   },
+   {
+    "file": "sfx/hentakan/batu-longsor-01.mp3",
+    "dur": 0.549,
+    "nama": "batu-longsor"
+   },
+   {
+    "file": "sfx/hentakan/batu-longsor-02.mp3",
+    "dur": 1.097,
+    "nama": "batu-longsor"
+   },
+   {
+    "file": "sfx/hentakan/batu-longsor-03.mp3",
+    "dur": 1.802,
+    "nama": "batu-longsor"
+   },
+   {
+    "file": "sfx/hentakan/batu-longsor-04.mp3",
+    "dur": 1.123,
+    "nama": "batu-longsor"
+   },
+   {
+    "file": "sfx/hentakan/tabrakan-mobil.mp3",
+    "dur": 6.034,
+    "nama": "tabrakan-mobil"
+   }
+  ],
+  "mekanik": [
+   {
+    "file": "sfx/mekanik/lego-pasang.mp3",
+    "dur": 2.011,
+    "nama": "lego-pasang"
+   }
+  ],
+  "lucu": [
+   {
+    "file": "sfx/lucu/piringan-berhenti.mp3",
+    "dur": 1.985,
+    "nama": "piringan-berhenti"
+   },
+   {
+    "file": "sfx/lucu/awww.mp3",
+    "dur": 1.646,
+    "nama": "awww"
+   },
+   {
+    "file": "sfx/lucu/anime-wow.mp3",
+    "dur": 3.082,
+    "nama": "anime-wow"
+   },
+   {
+    "file": "sfx/lucu/kwek-01.mp3",
+    "dur": 0.575,
+    "nama": "kwek"
+   },
+   {
+    "file": "sfx/lucu/kwek-02.mp3",
+    "dur": 0.731,
+    "nama": "kwek"
+   },
+   {
+    "file": "sfx/lucu/kwek-03.mp3",
+    "dur": 0.601,
+    "nama": "kwek"
+   },
+   {
+    "file": "sfx/lucu/kwek-04.mp3",
+    "dur": 0.575,
+    "nama": "kwek"
+   },
+   {
+    "file": "sfx/lucu/cicit.mp3",
+    "dur": 0.496,
+    "nama": "cicit"
+   },
+   {
+    "file": "sfx/lucu/gigit.mp3",
+    "dur": 0.34,
+    "nama": "gigit"
+   },
+   {
+    "file": "sfx/lucu/kentut.mp3",
+    "dur": 0.392,
+    "nama": "kentut"
+   }
+  ],
+  "momen": [
+   {
+    "file": "sfx/momen/drumroll.mp3",
+    "dur": 6.452,
+    "nama": "drumroll"
+   },
+   {
+    "file": "sfx/momen/jangkrik-hening.mp3",
+    "dur": 6.034,
+    "nama": "jangkrik-hening"
+   },
+   {
+    "file": "sfx/momen/sensor-bip.mp3",
+    "dur": 2.612,
+    "nama": "sensor-bip"
+   }
+  ],
+  "telepon": [
+   {
+    "file": "sfx/telepon/tutup-telepon.mp3",
+    "dur": 0.444,
+    "nama": "tutup-telepon"
+   },
+   {
+    "file": "sfx/telepon/dering-ponsel.mp3",
+    "dur": 6.034,
+    "nama": "dering-ponsel"
+   }
+  ],
+  "teriak": [
+   {
+    "file": "sfx/teriak/teriak-perempuan-01.mp3",
+    "dur": 3.971,
+    "nama": "teriak-perempuan"
+   },
+   {
+    "file": "sfx/teriak/teriak-perempuan-02.mp3",
+    "dur": 3.971,
+    "nama": "teriak-perempuan"
+   },
+   {
+    "file": "sfx/teriak/teriak-laki.mp3",
+    "dur": 4.362,
+    "nama": "teriak-laki"
+   }
+  ],
+  "suasana": [
+   {
+    "file": "sfx/suasana/malam.mp3",
+    "dur": 9.143,
+    "nama": "malam"
+   },
+   {
+    "file": "sfx/suasana/tetes-air-horor.mp3",
+    "dur": 20.036,
+    "nama": "tetes-air-horor"
+   },
+   {
+    "file": "sfx/suasana/api-berkobar.mp3",
+    "dur": 3.161,
+    "nama": "api-berkobar"
+   }
+  ]
+ },
+ "keterangan": {
+  "angin": "whoosh / swipe — transisi cepat (whip, geser, sapu)",
+  "zoom": "transisi zoom masuk/keluar",
+  "riser": "naik tegang sebelum momen penting",
+  "pop": "kartu, ikon, teks muncul",
+  "ui": "bunyi antarmuka halus — tombol, kartu kecil",
+  "klik": "poin muncul satu per satu, klik",
+  "mengetik": "teks efek mengetik",
+  "spidol": "highlight, coretan, lingkaran spidol",
+  "digital": "angka berjalan, data, glitch, layar",
+  "hentakan": "slam, stempel, angka penting, guncangan",
+  "mekanik": "transisi kubus, susun, tirai mekanik",
+  "lucu": "reaksi komedi",
+  "momen": "drumroll, hening canggung, sensor bip",
+  "telepon": "dering dan tutup telepon",
+  "teriak": "teriakan (kaget/horor)",
+  "suasana": "latar suasana panjang (malam, horor, api)"
+ }
+}
